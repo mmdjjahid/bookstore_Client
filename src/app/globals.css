@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+   themes: light --default;
+ }
+
+a.active {
+  color: rgb(34, 34, 34);
+  font-weight: bold;
+  border-bottom: 2px black solid;
+  background: #cecece;
+}
